@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@400;600&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: black;
+}
+
+.main {
+    height: 98vh;
+    background-image: url("img/bj.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    height: 98vh;
+    width: 100%;
+    opacity: 0.66;
+    background-color: rgb(0,0,0,0.6);
+}
+nav select{
+    background-color: transparent;
+    position: relative ;
+    color: white;
+    z-index: 3;
+    width: 100px;
+    height: 32px;
+     border-radius: 3px;
+     border: 1px solid whitesmoke ;
+}
+nav select option{
+    color: black;
+}
+nav button{
+    color: white;
+    background-color: rgb(229, 9, 20);
+    position: relative;
+     z-index: 3;
+     border-radius: 3px ;
+     height: 30px;
+     width: 70px;
+     border: 1px solid transparent ;
+     cursor: pointer;
+     font-weight: 500;
+    }
+
+nav {
+    max-width: 80vw;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    height: 62px;
+    align-items: center;
+}
+
+nav img {
+    color: red;
+    width: 144px;
+    position: relative;
+    z-index: 3;
+}
+nav.scrolled {
+    background: rgba(0, 0, 0, 0.9);
+}
+nav button {
+    position: relative;
+    z-index: 3;
+}
+.hero{
+    padding: 0 30px;
+    position: relative;
+    font-family: "Martel Sans", sans-serif;
+    height: calc(100% - 62px);
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+}
+.hero> :first-child{
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: 700;
+     height: 80px;
+     width: 432px;
+}
+.hero> :nth-child(2){
+    font-weight: 400;
+    text-align: center;
+    font-size: 14px;
+}
+.hero> :nth-child(3){
+    height: 48px;
+    width: 432px;
+    font-weight: 400;
+    text-align: center;
+    font-size: 0.8rem;
+}
+.inputs {
+    display: flex;
+}
+.hero input{
+    border: 1px solid white;
+    border-radius: 3px;
+    background-color: transparent;
+    font-size: 1rem;
+    color: white;
+    margin-right: 10px;
+    width: 300px;
+   cursor:text;
+}
+
+.hero button{
+    background-color: rgb(229, 9, 20);
+    position: relative;
+    height: 40px;
+   width: 200px;
+    color: white;
+    font-size: 20px ;
+    font-weight: 500;
+    flex-direction: row;
+    align-items: flex-start;
+    border: 1px solid rgb(229, 9, 20);
+    border-radius: 3px;
+    cursor: pointer;
+}
+.sep{
+    height: 7px;
+    background-color: rgb(71, 68, 68);
+    
+}
+.td{
+    margin:30px;
+    margin-left: 50px;
+    padding: 20px;
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+}
+.contain{
+    background-color: black;
+    height :400px;
+    width: 100%;
+}
+.contain ul{
+    list-style: none; 
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    display : grid;
+    grid-auto-flow: column;
+   justify-content: center;
+   align-items: top;
+   gap: 30px;
+   position: relative;
+}
+.contain ul li button{
+    height: 250px;
+    width: 200px;
+    border: 1px solid black;
+    cursor: pointer;
+    border-radius: 7px;
+}
+.contain ul li{
+    padding: 5px 10px;
+}
+.one button{
+    background-image: url("img/img1.jpg");
+    background-position: center center;
+   
+    object-fit:contain;
+}
+
+.two button{
+    background-image: url("img/img2.jpg");
+     background-position: center center;
+     object-fit:contain;
+     
+}
+.three button{
+    background-image: url("img/img3.jpg");
+    background-position: center center;
+    object-fit:contain;
+     
+}
+.four button{
+    background-image: url("img/img4.jpg");
+    background-position: center center;
+    object-fit:contain;
+}
+.five button{
+    background-image: url("img/img5.jpg");
+    background-position: center center;
+    object-fit:contain;
+}
+li div{
+    height: fit-content;
+}
